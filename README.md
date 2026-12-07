@@ -82,6 +82,14 @@ No se utilizó Simulink. El diseño de PCB se documenta mediante imágenes; no s
 
 - [Arduino/](Arduino/): firmware del controlador.
 - [MATLAB/](MATLAB/): script de identificación, diseño y simulación, junto al registro experimental original.
+- [Resultados/](Resultados/): función de transferencia y gráficas de identificación y control.
+- [CAD/](CAD/): modelo mecánico de Fusion 360.
+- [PCB/](PCB/): imágenes del diseño electrónico.
+- [Imagenes/](Imagenes/): fotografías de la maqueta y vistas CAD.
+- [Documentacion/](Documentacion/): informe final.
+- [Datasheets/](Datasheets/): hojas de datos de los componentes.
+
+Las carpetas de documentación e imágenes están preparadas para recibir los archivos pendientes de carga.
 
 Para reproducir la identificación, abrir MATLAB en la carpeta MATLAB y ejecutar las secciones 1–6 de `identificar_ball_beam.m`. Se requiere Control System Toolbox para el diseño y simulación. La sección 7 abre PID Tuner; para la sección 8, exportar el controlador como `C_ajustado` antes de ejecutarla.
 
