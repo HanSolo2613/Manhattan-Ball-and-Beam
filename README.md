@@ -38,7 +38,9 @@ Se realizaron seis ensayos con órdenes alternadas de +6 y -6 pasos desde la hor
 
 El modelo local obtenido es un doble integrador:
 
-$$G(s)=\\frac{-0.618404}{s^2}$$
+$G(s)=\frac{-0.618404}{s^2}$
+
+![Función de transferencia identificada en MATLAB](Resultados/funcion_transferencia.webp)
 
 La ganancia tiene unidades de cm/(s²·paso). El signo negativo corresponde al sentido del montaje.
 
@@ -75,6 +77,8 @@ La confirmación de llegada exige cinco lecturas válidas consecutivas dentro de
 - La tolerancia de ±0,7 cm es el criterio de llegada configurado para la prueba final, no una garantía de permanencia indefinida en banda. No se dispone aquí de registros cuantitativos completos de las pruebas físicas en lazo cerrado.
 
 ## Organización y reproducción
+
+No se utilizó Simulink. El diseño de PCB se documenta mediante imágenes; no se dispone del archivo editable original.
 
 - [Arduino/](Arduino/): firmware del controlador.
 - [MATLAB/](MATLAB/): script de identificación, diseño y simulación, junto al registro experimental original.
