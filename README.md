@@ -83,7 +83,7 @@ No se utilizó Simulink. El diseño de PCB se documenta mediante imágenes; no s
 - [Arduino/](Arduino/): firmware del controlador.
 - [MATLAB/](MATLAB/): script de identificación, diseño y simulación, junto al registro experimental original.
 - [Resultados/](Resultados/): función de transferencia y gráficas de identificación y control.
-- [CAD/](CAD/): modelo mecánico de Fusion 360.
+- [CAD/](CAD/): modelo mecánico de Fusion 360. [Descargar archivos CAD (.f3z) desde Google Drive](https://drive.google.com/drive/folders/1dlLnAqvTp9L1Pq4aI9ada-_tUjvYTo2W?usp=drive_link).
 - [PCB/](PCB/): imágenes del diseño electrónico.
 - [Imagenes/](Imagenes/): fotografías de la maqueta y vistas CAD.
 - [Documentacion/](Documentacion/): informe final.
